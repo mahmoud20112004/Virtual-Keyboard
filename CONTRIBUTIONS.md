@@ -1,7 +1,7 @@
-# Contributions
+﻿# Contributions
+
+This is an individual project by Mahmoud Said Khamis (mahmoud20112004).
 
 | Member | Work done |
 |---|---|
-| Mahmoud (mahmoud20112004) | _fill in_ |
-| _Member 2_ | _fill in_ |
-| _Member 3_ | _fill in_ |
+| Mahmoud Said Khamis | Application, hand tracking and typing logic, notebook, tests and documentation |
