@@ -12,9 +12,6 @@ hand landmarks; a thumb-index **pinch** presses the key under the cursor.
 No deployed demo. The app reads the webcam of the computer it runs on (OpenCV), so it does not
 work on Streamlit Cloud. Run it locally.
 
-## Run locally (Windows, Python 3.12)
-Double-click `setup.bat` once, then `run.bat`. Or:
-
 ```powershell
 git clone https://github.com/mahmoud20112004/Virtual-Keyboard.git
 cd Virtual-Keyboard
