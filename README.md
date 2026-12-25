@@ -34,3 +34,7 @@ The outputs saved in the notebook use simulated samples unless it was re-run wit
 - `docs/`: architecture, user manual (Arabic), testing, limitations
 
 See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for team roles.
+
+## Demo video
+
+[Watch the demo](docs/demo.mp4)
