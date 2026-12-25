@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+calibration.json
+settings.json
+results/
+data/
