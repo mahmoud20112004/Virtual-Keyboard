@@ -23,7 +23,7 @@ py -3.12 -m venv .venv
 ## Dataset
 No public dataset: hand detection uses the pre-trained MediaPipe Hand Landmarker.
 The notebook can record our own open/pinch samples to tune the click threshold.
-The outputs saved in the notebook use simulated samples unless it was re-run with a recording.
+The saved notebook results come from our own webcam recording.
 
 ## Project structure
 - `app.py`: Streamlit interface
